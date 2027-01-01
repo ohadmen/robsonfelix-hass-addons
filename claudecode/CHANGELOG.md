@@ -2,7 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [1.2.78-swipe1] - 2027-01-01
+
+Trial build, made on the Home Assistant host instead of pulled.
 
 ### Fixed
 - Swiping did not scroll the terminal on phones and tablets: xterm.js ignores
